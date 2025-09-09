@@ -1,0 +1,758 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\models\\bookborrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:models\\bookborrowing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\database\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:database\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\booklibraryapiproj.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:booklibraryapiproj.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\migrations\\20250818110302_initdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:migrations\\20250818110302_initdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\controllers\\bookborrowingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:controllers\\bookborrowingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\migrations\\20250818110302_initdatabase.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:migrations\\20250818110302_initdatabase.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|c:\\users\\lenovo\\desktop\\hits\\booklibraryapiproj\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70324DA2-D119-4E3C-B26A-598FD0EBCFA4}|BookLibraryApiProj.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\BookLibraryMvc\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\DataBase\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Models\\Book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Models\\Author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\BookMvcController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Controllers\\BookMvcController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Properties\\launchSettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\_ViewImports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Models\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\BookLibraryMvcProj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BookLibraryMvcProj\\BookLibraryMvcProj.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookBorrowing.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\BookBorrowing.cs",
+              "RelativeDocumentMoniker": "Models\\BookBorrowing.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\BookBorrowing.cs",
+              "RelativeToolTip": "Models\\BookBorrowing.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:42:36.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookLibraryMvcProj.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.AssemblyInfo.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAewA4AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:23:48.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BookLibraryMvcProj.RazorAssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\obj\\Release\\net8.0\\BookLibraryMvcProj.RazorAssemblyInfo.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAewA0AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:12:04.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\DataBase\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataBase\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\DataBase\\AppDbContext.cs",
+              "RelativeToolTip": "DataBase\\AppDbContext.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAgwAIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:58:37.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:01:58.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookLibraryApiProj.http",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryApiProj.http",
+              "RelativeDocumentMoniker": "BookLibraryApiProj.http",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryApiProj.http",
+              "RelativeToolTip": "BookLibraryApiProj.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-19T09:18:17.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:54:21.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250818110302_Initdatabase.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\20250818110302_Initdatabase.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250818110302_Initdatabase.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\20250818110302_Initdatabase.cs",
+              "RelativeToolTip": "Migrations\\20250818110302_Initdatabase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:03:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAWwAwAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:11:48.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T11:00:03.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Program.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Program.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:41:36.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\appsettings.json",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\appsettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\appsettings.json",
+              "RelativeToolTip": "BookLibraryMvcProj\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T11:43:06.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookBorrowingController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\BookBorrowingController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookBorrowingController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\BookBorrowingController.cs",
+              "RelativeToolTip": "Controllers\\BookBorrowingController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:52:25.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "Controllers\\AuthorController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:08:18.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BookLibraryApiProj.AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0\\BookLibraryApiProj.AssemblyInfo.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAWwA8AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:12:37.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:12:30.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T09:10:30.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Controllers\\BookController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:10:23.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250818110302_Initdatabase.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\20250818110302_Initdatabase.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250818110302_Initdatabase.Designer.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Migrations\\20250818110302_Initdatabase.Designer.cs",
+              "RelativeToolTip": "Migrations\\20250818110302_Initdatabase.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:09:53.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "Models\\Author.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Models\\Author.cs",
+              "RelativeToolTip": "Models\\Author.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:54:14.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:59:07.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\BookMvc\\Index.cshtml",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAiwBIAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T07:57:58.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Book.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Models\\Book.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAQwAYAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:25:37.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\BookMvc\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:52:02.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\AuthorMvc\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:17.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\AuthorMvc\\Create.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:50:57.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\Author.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Models\\Author.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:25:21.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuthorMvcController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Controllers\\AuthorMvcController.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAIwBQAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:26:38.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BookMvcController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\BookMvcController.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Controllers\\BookMvcController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\BookMvcController.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Controllers\\BookMvcController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAALkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:27:03.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T08:31:00.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\AuthorMvc\\Index.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:42.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BookLibraryMvcProj\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAiwBsAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T07:35:36.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAAABwAAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T12:15:38.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T12:17:16.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T08:16:17.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T08:16:08.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "BookLibraryMvcProj\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:31:21.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-19T07:25:10.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\AuthorMvc\\Details.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAswB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:28.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\AuthorMvc\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:38.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\BookMvc\\Create.cshtml",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAowCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:51.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml",
+              "RelativeToolTip": "BookLibraryMvcProj\\Views\\BookMvc\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T11:51:58.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BookLibraryMvcProj.csproj",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\BookLibraryMvcProj.csproj",
+              "RelativeDocumentMoniker": "BookLibraryMvcProj\\BookLibraryMvcProj.csproj",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits\\BookLibraryApiProj\\BookLibraryMvcProj\\BookLibraryMvcProj.csproj",
+              "RelativeToolTip": "BookLibraryMvcProj\\BookLibraryMvcProj.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T11:28:13.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\BookLibraryMvc\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Hits_Training\\BookLibrary\\BookLibraryMvc\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\BookLibraryMvc\\Program.cs",
+              "RelativeToolTip": "..\\..\\Hits_Training\\BookLibrary\\BookLibraryMvc\\Program.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAIBJwCQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:41:44.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\Hits_Training\\BookLibrary\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\Program.cs",
+              "RelativeToolTip": "..\\..\\Hits_Training\\BookLibrary\\Program.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAIBJwB4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T11:01:51.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\DataBase\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\Hits_Training\\BookLibrary\\DataBase\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Desktop\\Hits_Training\\BookLibrary\\DataBase\\AppDbContext.cs",
+              "RelativeToolTip": "..\\..\\Hits_Training\\BookLibrary\\DataBase\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:58:05.574Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
